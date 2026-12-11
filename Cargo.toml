@@ -10,6 +10,10 @@ keywords = ["autumn", "pixijs", "canvas", "htmx", "plugin"]
 categories = ["web-programming", "graphics"]
 exclude = [".github/", "docs/", "tests/", "static/", "examples/", "scripts/make_fixture_images.py", "CLAUDE.md", "clippy.toml", "package.json", "package-lock.json"]
 
+[workspace]
+# The xtask crate is the task runner. It is not published.
+members = [".", "xtask"]
+
 [features]
 default = []
 
